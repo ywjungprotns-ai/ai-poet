@@ -1,11 +1,11 @@
 from langchain_core.output_parsers import StrOutputParser
 from langchain_core.prompts import ChatPromptTemplate
 from langchain.chat_models import init_chat_model
-from dotenv import load_dotenv
+# from dotenv import load_dotenv
 import streamlit as st
 import os
 # api 키 가져오기
-load_dotenv()
+# load_dotenv()
 api_key = os.getenv("OPENAI_API_KEY")
 
 #모델 생성
